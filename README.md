@@ -1,4 +1,4 @@
-# Layered Typewriter Art Generator
+# Layered Typewriter Art 
 
 A Python program that converts photographs into typewriter-style artwork using text characters.
 
